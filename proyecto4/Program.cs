@@ -1,0 +1,4 @@
+using MazeGameApp;
+
+ApplicationConfiguration.Initialize();
+Application.Run(new Form1());
